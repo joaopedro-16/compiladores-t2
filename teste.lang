@@ -1,0 +1,21 @@
+/*
+ * Arquivo de teste para o novo analisador lexico.
+ * Cobre multiplas funcionalidades.
+*/
+int main() {
+    int valor_total = 100;
+    float saldo = 99.5;
+    char inicial = 'J';
+
+    // Teste de controle de fluxo e operadores
+    if (valor_total >= 1) {
+        valor_total = valor_total + 2; // Incremento
+    } else {
+        return "valor zerado";
+    }
+
+    /* O erro lexico esta na proxima linha */
+    int x $; // O caractere '$' nao e reconhecido
+
+    return 0;
+}

@@ -1,0 +1,21 @@
+/* 
+ * teste.receita
+ * Testando a gramática baseada em culinária.
+ */
+
+receita medida principal() {
+    medida porcoes vira 5;
+    liquido agua vira 2.5;
+
+    prove (porcoes menos_que 10) {
+        porcoes vira porcoes adiciona 1;
+    } se_ruim {
+        porcoes vira porcoes tira 1;
+    }
+
+    cozinhando (porcoes mais_que 0) {
+        porcoes vira porcoes tira 1;
+    }
+
+    sirva porcoes;
+}
